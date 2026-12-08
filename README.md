@@ -240,10 +240,6 @@ No environment variables are required for this project. The application uses har
 - iOS: Requires CocoaPods for native dependency resolution
 - The app uses autolinking for React Native modules
 
-## Screenshots
-
-_(No screenshots available in the repository)_
-
 ## Learn More
 
 - [React Native Documentation](https://reactnative.dev)
